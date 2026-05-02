@@ -54,7 +54,7 @@ All tests were run using the same prompt:
 ##  Notebook
 
 All experiments, outputs, and comparisons are contained in:
- [Click here to view Notebook]()
+ [Click here to view Notebook](Inference_study.ipynb)
 
 This includes:
 
